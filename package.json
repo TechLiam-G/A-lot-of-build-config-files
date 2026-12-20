@@ -1,0 +1,12 @@
+{
+  "name": "my-own-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "echo \"No build configured\"",
+    "test": "echo \"No tests configured\""
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
